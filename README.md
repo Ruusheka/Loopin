@@ -144,38 +144,29 @@ This clean separation keeps UI, logic, and database layers independent.
 
 Only **two commands** are required.
 
-### 1️⃣ Compile
+1️⃣ Compile
 ```bash
 javac -cp "lib/mysql-connector-j-9.5.0.jar" (Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName })
 2️⃣ Run
 bash
 Copy code
 java -cp "lib/mysql-connector-j-9.5.0.jar;." Main
-🖼 Screenshot
+
 
 🔮 Future Enhancements
-Image-based posts
-
-Friend requests
-
-Messaging system
-
-Emoji reactions
-
-Profile editing
-
-Dark mode
+- Image-based posts
+- Friend requests
+- Messaging system
+- Emoji reactions
+- Profile editing
+- Dark mode
 
 💻 Tech Stack
-Frontend: Java Swing
-
-Backend: Java JDBC
-
-Database: MySQL
-
-UI Styling: Custom graphics, gradients, rounded components
-
-JAR: mysql-connector-j-9.5.0.jar
+- Frontend: Java Swing
+- Backend: Java JDBC
+- Database: MySQL
+- UI Styling: Custom graphics, gradients, rounded components
+- JAR: mysql-connector-j-9.5.0.jar
 
 🧑‍💻 Developer
 Made with ❤️ by Ruusheka
