@@ -75,17 +75,17 @@ It proves that **Java Swing**, when designed properly, can feel interactive, cle
 Loopin
 │
 ├── src/
-│ ├── Main.java → Entry point
-│ ├── View/ → UI screens & custom components
-│ ├── Controller/ → Business logic & actions
-│ ├── Model/ → Database models & queries
-│ ├── Utils/ → Constants, themes, helpers
+│   ├── Main.java              → Application entry point
+│   ├── View/                  → UI screens & custom components
+│   ├── Controller/            → Business logic & actions
+│   ├── Model/                 → Database models & queries
+│   ├── Utils/                 → Constants, themes, helpers
 │
 ├── lib/
-│ └── mysql-connector-j-9.5.0.jar
+│   └── mysql-connector-j-9.5.0.jar
 │
 ├── assets/
-│ └── screenshot.png
+│   └── screenshot.png
 │
 └── README.md
 
@@ -145,13 +145,10 @@ This clean separation keeps UI, logic, and database layers independent.
 Only **two commands** are required.
 
 1️⃣ Compile
-
-```bash
 javac -cp "lib/mysql-connector-j-9.5.0.jar" (Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName })
 
-2️⃣ Run
 
-```bash
+2️⃣ Run
 java -cp "lib/mysql-connector-j-9.5.0.jar;." Main
 
 
@@ -173,5 +170,6 @@ java -cp "lib/mysql-connector-j-9.5.0.jar;." Main
 🧑‍💻 Developer
 Made with ❤️ by Ruusheka
 Focused on building clean, interactive Java UI projects.
+
 
 
