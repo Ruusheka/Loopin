@@ -1,6 +1,6 @@
 # **Loopin — Connect. Share. Loop.**
 
-![Loopin Banner](./assets/loopin.png)
+![Loopin Banner](./assets/Screenshot%202025-12-10%20161043.png)
 
 ---
 
@@ -195,3 +195,4 @@ Jar: mysql-connector-j-9.5.0.jar
 🧑‍💻 Developer
 Made with ❤️ by Ruusheka
 Focused on building clean, interactive Java UI projects.
+
