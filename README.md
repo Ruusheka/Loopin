@@ -145,11 +145,13 @@ This clean separation keeps UI, logic, and database layers independent.
 Only **two commands** are required.
 
 1️⃣ Compile
-javac -cp "lib/mysql-connector-j-9.5.0.jar" (Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName })
+
+- javac -cp "lib/mysql-connector-j-9.5.0.jar" (Get-ChildItem -Recurse -Filter *.java | ForEach-Object { $_.FullName })
 
 
 2️⃣ Run
-java -cp "lib/mysql-connector-j-9.5.0.jar;." Main
+
+- java -cp "lib/mysql-connector-j-9.5.0.jar;." Main
 
 
 🔮 Future Enhancements
@@ -170,6 +172,7 @@ java -cp "lib/mysql-connector-j-9.5.0.jar;." Main
 🧑‍💻 Developer
 Made with ❤️ by Ruusheka
 Focused on building clean, interactive Java UI projects.
+
 
 
 
